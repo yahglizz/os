@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+agentdb.rvf
+agentdb.rvf.lock
+marcus_state/
+uploads/
+screenshots/
+.env
+*.out.log
+*.err.log
+ruvector.db
